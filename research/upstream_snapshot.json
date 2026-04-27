@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "PyTorch Single Controller",
+    "nameWithOwner": "meta-pytorch/monarch",
+    "stargazerCount": 1018,
+    "updatedAt": "2026-04-27T15:23:44Z",
+    "url": "https://github.com/meta-pytorch/monarch"
+  },
+  "issues": [
+    {
+      "number": 3528,
+      "title": "Add flame graph support for distributed telemetry (from the admin API).",
+      "url": "https://github.com/meta-pytorch/monarch/issues/3528"
+    },
+    {
+      "number": 3437,
+      "title": "PySpan is unsendable panic when async endpoints cross await boundaries",
+      "url": "https://github.com/meta-pytorch/monarch/issues/3437"
+    },
+    {
+      "number": 3435,
+      "title": "call() blocks indefinitely when a child process in the mesh is killed",
+      "url": "https://github.com/meta-pytorch/monarch/issues/3435"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 3616,
+      "title": "[hyperactor_mesh] replace Name with mesh id types throughout",
+      "url": "https://github.com/meta-pytorch/monarch/pull/3616"
+    },
+    {
+      "number": 3615,
+      "title": "[hyperactor_mesh] add ResourceId and mesh id types",
+      "url": "https://github.com/meta-pytorch/monarch/pull/3615"
+    },
+    {
+      "number": 3614,
+      "title": "[hyperactor] switch reference:: Display/FromStr to underlying ref_:: format",
+      "url": "https://github.com/meta-pytorch/monarch/pull/3614"
+    }
+  ]
+}
